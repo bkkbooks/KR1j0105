@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR1j0105/v1
+canonical_location: https://kanripo.org/bkk/KR1j0105/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 篡文一卷
+  identifiers:
+    krp: KR1j0105
+  tags:
+    kr-categories: KR1j
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR1j0105.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR1j0105_001.yaml, hash: 'sha256:992bc025022f3750a984769e78f0b02a9c74fac36f43a0c46b3c48455defa607'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR1j0105_001.markers.yaml, hash: 'sha256:fd99803422a9e9eaf3f6ed7d7d137ba5743948b20d862b23cdb1c82fc27917a2'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR1j0105_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 2256
+  label: 纂文
+  type: section
+  level: 1
+hash: sha256:bc836a75a8c322f18df2fac29702b1aaea113c069e05c175d0974246e3212fd6
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

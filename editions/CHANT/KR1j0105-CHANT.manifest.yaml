@@ -1,0 +1,34 @@
+canonical_identifier: bkk:krp/KR1j0105/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR1j0105/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 篡文一卷
+  identifiers:
+    krp: KR1j0105
+  tags:
+    kr-categories: KR1j
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR1j0105.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR1j0105_001-CHANT.yaml, hash: 'sha256:d4e357616a8f5da94ae00856ba84cbf19b2b3e80b41b842ee82b0472b280768c'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR1j0105_001-CHANT.markers.yaml, hash: 'sha256:25c5eeff7edf9bbb2ee5682d022df49e5957f7d69e03970575d670939136d521'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR1j0105_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 2256
+  label: 纂文
+  type: section
+  level: 1
+hash: sha256:144febf6d0b493e17f07aa5dbc410049208a548cd32fd72df8fc241430225493
